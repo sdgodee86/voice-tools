@@ -23,7 +23,6 @@ footer p { margin: 0 0 6px; }
 @media (min-width: 760px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   a { flex-direction: column; align-items: flex-start; padding: 26px 24px; }
-  a > span { flex: 1; display: flex; flex-direction: column; }
-  small { margin-top: auto; padding-top: 12px; }
   svg { width: 112px; height: 112px; padding: 28px; }
 }
+@media (min-width: 760px) and (max-width: 1000px) { i { min-height: 3.1em; } }
